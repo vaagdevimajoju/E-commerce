@@ -1,0 +1,166 @@
+#shopee{
+    color:darkslategrey;
+    margin-left:52px;
+    font-size: 50px;
+  }
+  #shopee{
+    cursor: pointer;
+  }
+  #link{
+    text-decoration: none;
+  }
+  nav li{
+  padding-top: 75px;
+  margin-left: 30px;
+  color:black;
+  margin-right: 2px;
+  list-style-type: none;
+  }
+  nav {
+    display: inline-flex;
+    padding-right: 210px;
+    position: fixed;
+  }
+  #men{
+    padding-left: 128px;
+  }
+  body{
+    font-family: sans-serif,'Times New Roman';
+    margin: 0%;
+  }
+  li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .log{
+    font-size: 15px;
+    color:lightslategray;
+    margin-right: auto;
+  }
+  #navbar{
+    background-color: aliceblue;
+    z-index: 2;
+  }
+form{
+  position: relative;
+  background-color: lightyellow;
+  border-radius: 25px;
+  padding: 5px;
+  width: 250px;
+  height: 25px;
+  margin-top:65px ;
+  margin-left: 10px;
+  border: 1px solid black;
+}
+#textbox{
+  width: 250px;
+  height: 25px;
+  border-radius: 25px;
+  border: none;
+  background-color: lightyellow;
+}
+#symbol{
+  position: absolute;
+  top:8px;
+  right:10px;
+  border: none;
+  background-color: lightyellow;
+  font-size: 17px;
+}
+#textbox:focus{
+  outline: none;
+}
+.banner{
+  height: 450px;
+  padding-top:150px;
+}
+#pictures{
+  display: flex;
+  gap:5px;
+}
+#pictures img{
+width: 233px;
+height: 250px;
+transition: 1s;
+}
+ #pictures img:hover{
+  transform: scale(1.2);
+  z-index: 1;
+  cursor: pointer;
+}
+#name1{
+  margin-left: 100px;
+  color: darkslategray;
+}
+#name2{
+    border:none;
+    margin-top: 25px;
+    margin-left: 18px;
+    border-bottom: 1px solid lightslategrey;
+    padding-right: 150px;
+}
+#name2:focus{
+    outline:none;
+}
+#name3{
+  border:none;
+  margin-top: 25px;
+  margin-left: 18px;
+  border-bottom: 1px solid lightslategrey;
+  padding-right: 150px;
+}
+#name3:focus{
+  outline:none;
+}
+#signin{
+    margin-top:30px;
+    margin-left:20px;
+    padding: 8px 130px 8px 130px;
+    background-color: darkslategray;
+    color:whitesmoke;
+    border: none;
+}
+#signin:focus{
+    outline-color: darkslategray;
+}
+.name1{
+    margin-left: 20px;
+    color: lightslategrey;
+}
+.name1:hover{
+    cursor: default;
+    text-decoration: underline;
+}
+#total{
+    border:1px solid darkslategray;
+    width:360px;
+    margin-left:550px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+h2{
+  color: black;
+}
+#separate img{
+  width: 250px;
+  height: 300px;
+  margin-left:32px;
+  margin-top: 20px;
+  border:1px solid black;
+}
+#totaldata{
+  display: flex;
+              
+}
+#sepdata{
+  margin-left: 130px;
+}
+#sepimage img{
+  width: 280px;
+  height: 300px;
+  margin-left: 30px;
+}
+#addtocart{
+  padding: 8px 20px;
+  background-color: lightgrey;
+}
